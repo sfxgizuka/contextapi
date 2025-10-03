@@ -1,25 +1,14 @@
-import logo from './logo.svg';
-import './App.css';
+import React from 'react'
+import { TransactionDashboard } from './TransactionDashboard'
+import { TransactionProvider } from './TransactionContext'
 
-function App() {
+
+const paymentApp = ()=>{
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+    <TransactionProvider>
+        <TransactionDashboard></TransactionDashboard>
+    </TransactionProvider>
+  )
 }
 
-export default App;
+export default paymentApp;
